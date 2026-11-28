@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ice Cream Heaven</title>
+    <link rel="stylesheets" href="iceflex.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-bos;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background-color: #e2b2c5;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 25px;
+            background-color: #e2b2c5;
+            color: azure;
+        }
+        header h1 {
+                 font-size: 3rem;
+                 text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        header p {
+              margin-top: 10px;
+              font-size: 1,2rem;
+        }
+        nav {
+            text-align: center;
+            background-color: #d37daa;
+            padding: 15px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- FLAVORS ---------- */
+        .container {
+            padding: 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #ff6f91;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .icecream-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .icecream-card {
+            width: 220px;
+            background-color: #fff0f5;
+            box-shadow: 0px 0px 15px gray;
+            border-radius: 20px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .icecream-card:hover {
+            transform: translateY(-8px);
+            transition: 0.3s;
+        }
+
+        .icecream-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .card-content h3 {
+            color: #ff6f91;
+            margin-top: 12px;
+        }
+
+        .price {
+            margin-top: 5px;
+            color: #555;
+        }
+
+        /* ---------- OFFERS ---------- */
+        .offers {
+            background-color: #fff0f5;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .offers h2 {
+            color: #ff6f91;
+            margin-bottom: 10px;
+        }
+
+        /* ---------- CONTACT ---------- */
+        .contact {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .contact h2 {
+            color: #ff6f91;
+            margin-bottom: 10px;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background-color: #ff9aa2;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header id="home">
+
+        <h1>🍦 Ice Cream Heaven 🍨</h1>
+
+        <p>Happiness Served in Every Scoop!</p>
+
+    </header>
+
+
+
+    <!-- Navigation Bar -->
+
+
+
+    <nav>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#flavors">Flavors</a></li>
+
+            <li><a href="#offers">Offers</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- Ice Cream Flavors -->
+
+
+
+    <main class="container" id="flavors">
+
+
+
+        <h2 class="section-title">Our Delicious Flavors</h2>
+
+
+
+        <div class="icecream-container">
+
+
+
+            <!-- Vanilla -->
+
+
+
+            <div class="icecream-card">
+
+                <img
+
+                    src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500"
+
+                    alt="Vanilla Ice Cream">
+
+
+
+                <div class="card-content">
+
+                    <h3>Vanilla Dream</h3>
+
+                    <p class="price">Price: ₹120</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Chocolate -->
+
+
+
+            <div class="icecream-card">
+
+                <img
+
+                    src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500"
+
+                    alt="Chocolate Ice Cream">
+
+
+
+                <div class="card-content">
+
+                    <h3>Choco Blast</h3>
+
+                    <p class="price">Price: ₹150</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Strawberry -->
+
+
+
+            <div class="icecream-card">
+
+                <img
+
+                    src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500"
+
+                    alt="Strawberry Ice Cream">
+
+
+
+                <div class="card-content">
+
+                    <h3>Strawberry Swirl</h3>
+
+                    <p class="price">Price: ₹180</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Mango -->
+
+
+
+            <div class="icecream-card">
+
+                <img
+
+                    src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=500"
+
+                    alt="Mango Ice Cream">
+
+
+
+                <div class="card-content">
+
+                    <h3>Mango Tango</h3>
+
+                    <p class="price">Price: ₹200</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Mint -->
+
+
+
+            <div class="icecream-card">
+
+                <img
+
+                    src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?w=500"
+
+                    alt="Mint Ice Cream">
+
+
+
+                <div class="card-content">
+
+                    <h3>Minty Fresh</h3>
+
+                    <p class="price">Price: ₹250</p>
+
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </main>
+
+
+
+    <!-- Offers Section -->
+
+
+
+    <section class="offers" id="offers">
+
+
+
+        <h2>Special Offers! 🎉</h2>
+
+
+
+        <p>
+
+            Enjoy delicious ice creams at amazing prices.
+
+            Buy 2 scoops and get 1 scoop free!
+
+        </p>
+
+
+
+    </section>
+
+
+
+    <!-- Contact Section -->
+
+
+
+    <section class="contact" id="contact">
+
+
+
+        <h2>Contact Us</h2>
+
+
+
+        <p>Email: icecreamheaven@gmail.com</p>
+
+
+
+        <p>Phone: +91 9876543210</p>
+
+
+
+    </section>
+
+
+
+    <!-- Footer -->
+
+
+
+    <footer>
+
+
+
+        <p>
+
+            © 2025 Ice Cream Heaven.
+
+            Made with ❤️ and sprinkles.
+
+        </p>
+
+
+
+    </footer>
+
+
+
+</body>
+
+</html>
+
+Private
